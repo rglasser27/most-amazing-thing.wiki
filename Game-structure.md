@@ -1,4 +1,8 @@
-Here is a broad overview of the parts of the program. Use it as a guide for exploring game features
+Here is a broad overview of the parts of the program. Use it as a guide for exploring game features.
+
+## High level overview
+
+* [[Overall game objective]]
 
 ## Tech info
 * [[How old code was ported]]
@@ -13,4 +17,3 @@ Here is a broad overview of the parts of the program. Use it as a guide for expl
 * [[Night Rocks]]
 * [[Huts and cultures]]
 * [[Currency and trading]]
-* [[Overall objective]]
