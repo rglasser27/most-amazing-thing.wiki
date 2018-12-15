@@ -7,5 +7,9 @@ pick a task and get on it.
 
 Your process may vary, but here's a short guide to match my own development environment.
 
-# Download [IntelliJ IDEA](https://www.jetbrains.com/idea/) as your development environment. The free version should work.
-# Get IDEA running with [Android Studio](https://blog.jetbrains.com/idea/2013/05/intellij-idea-and-android-studio-faq/).
+1. Download [IntelliJ IDEA](https://www.jetbrains.com/idea/) as your development environment. The free version should work.
+2. Get IDEA running with [Android Studio](https://blog.jetbrains.com/idea/2013/05/intellij-idea-and-android-studio-faq/).
+3. Install gradle.
+4. Download the source code from this git repo.
+5. Set up a simulated phone in Android to run it on.
+6. Run the program with the debugger to breakpoint and step through code that's of interest to you.
