@@ -10,3 +10,7 @@
 ## Existing text files
 
 You can find text translations of all the original .bas files in [this source folder](https://github.com/rglasser27/most-amazing-thing/tree/master/app/src/legacy/in-search-of-the-most-amazing-thing/codetext).
+
+Reference guide
+
+This [GWBasic manual](https://hwiegman.home.xs4all.nl/gw-man/index.html) is a fairly reliable reference for how the language works.
