@@ -9,4 +9,4 @@
 
 ## Existing text files
 
-You can find text translations of all the original .bas files in (https://github.com/rglasser27/most-amazing-thing/tree/master/app/src/legacy/in-search-of-the-most-amazing-thing/codetext)[this source folder].
+You can find text translations of all the original .bas files in [this source folder](https://github.com/rglasser27/most-amazing-thing/tree/master/app/src/legacy/in-search-of-the-most-amazing-thing/codetext).
