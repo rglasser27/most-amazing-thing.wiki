@@ -13,3 +13,11 @@ Your process may vary, but here's a short guide to match my own development envi
 4. Download the source code from this git repo.
 5. Set up a simulated phone in Android to run it on.
 6. Run the program with the debugger to breakpoint and step through code that's of interest to you.
+
+## References for old technology
+This [GWBasic manual](https://hwiegman.home.xs4all.nl/gw-man/index.html) is a fairly reliable reference for the
+program code.
+
+See also:
+* [[How old code was ported]]
+* [[Display and animation]]
