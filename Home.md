@@ -6,7 +6,10 @@ https://en.wikipedia.org/wiki/In_Search_of_the_Most_Amazing_Thing
 I don't have a handle on the copyright situation with the original game, so if you are the owner,
 please contact russell@russellglasser.com.
 
-## Current task list
+# Important pages
+
+* [[Information about the original game]]
+* [[How to contribute]]
 
 There is a "to do" list at https://github.com/rglasser27/most-amazing-thing/projects/1. If you would like to contribute,
 pick a task and get on it.
