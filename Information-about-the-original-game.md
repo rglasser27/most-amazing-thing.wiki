@@ -7,4 +7,4 @@ To play the game on a PC, you should first download [https://www.dosbox.com/](DO
 
 Open the game folder in DOSBox, then run "start.bat".
 
-The game was intended to run of of a 5.25" boot disk, so it was not very friendly to PC users wishing to enter and exit the game gracefully. To quit, you will need to first hit Ctrl+C. At that point, the code will exit but you will still be running Basic in a weird screen mode. To return to the command prompt, type "exit."
+The game was intended to run off of a 5.25" boot disk, so it was not very friendly to PC users wishing to enter and exit the game gracefully. To quit, you will need to first hit Ctrl+C. At that point, the code will exit but you will still be running Basic in a weird screen mode. To return to the command prompt, type "exit."
